@@ -1,0 +1,21 @@
+
+$c1: rgb(211, 241, 155);
+$c2: rgb(137, 150, 217);
+
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0 ;
+    background-color: $c1;
+}
+
+.content{
+    width: 80%;
+    margin: auto;
+    padding: 20px;
+    background-color: $c2;
+    box-shadow: 0px 0px 10px rgba(0,0,0,0.1);
+    border-radius: 5px;
+    text-align: center;
+}
